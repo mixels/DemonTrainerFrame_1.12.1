@@ -1,6 +1,7 @@
-DeamonTrainerFrame by Razzer (http://wow.pchjaelp.dk)
+DeamonTrainerFrame
 
-If you like this mod please consider making a donation at http://wow.pchjaelp.dk
+Original addon by Razzer (http://wow.pchjaelp.dk)
+Continuation by Mixels
 
 Installation:
 Put the DeamonTrainerFrame folder into the \World of Warcraft\Interface\AddOns\ directory.
